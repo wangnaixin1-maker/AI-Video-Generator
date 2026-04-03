@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env / Conda
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
+
+# Logs
+*.log
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+unsloth_compiled_cache/
+
+# Models / checkpoints / weights
+models/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Generated outputs
+outputs/
+runs/
+results/
+
+# Media files
+*.mp4
+*.wav
+*.mp3
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+
+# Large caches
+hf_cache/
+torch_cache/
+modelscope_cache/
+
+# Notebook
+.ipynb_checkpoints/
+data/raw/
+data/processed/
